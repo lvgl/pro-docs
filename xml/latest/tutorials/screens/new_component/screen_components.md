@@ -1,4 +1,4 @@
-```xml title="tutorials/screens/new_component/screen_components.xml" source="https://github.com/lvgl/lvgl_pro/blob/18e1933b22cf7c1855a2e4dd6768cbc8bc703134/tutorials/screens/new_component/screen_components.xml"
+```xml title="tutorials/screens/new_component/screen_components.xml" source="https://github.com/lvgl/lvgl_pro/blob/797526ede37d260c73a430cc7998b22761e36c94/tutorials/screens/new_component/screen_components.xml"
 <!-- Use all our components to create a screen with a column layout -->
 <screen>
 	<view

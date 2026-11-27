@@ -1,4 +1,4 @@
-```xml title="examples/lvgl_pro/screens/lv_example_checkbox.xml" source="https://github.com/lvgl/lvgl_pro/blob/18e1933b22cf7c1855a2e4dd6768cbc8bc703134/examples/lvgl_pro/screens/lv_example_checkbox.xml"
+```xml title="examples/lvgl_pro/screens/lv_example_checkbox.xml" source="https://github.com/lvgl/lvgl_pro/blob/797526ede37d260c73a430cc7998b22761e36c94/examples/lvgl_pro/screens/lv_example_checkbox.xml"
 <!--
  @title Checkbox
  @brief A checked and a disabled checkbox, plus a two-way bound pair.

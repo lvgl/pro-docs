@@ -1,4 +1,4 @@
-```xml title="tutorials/components/row/row.xml" source="https://github.com/lvgl/lvgl_pro/blob/18e1933b22cf7c1855a2e4dd6768cbc8bc703134/tutorials/components/row/row.xml"
+```xml title="tutorials/components/row/row.xml" source="https://github.com/lvgl/lvgl_pro/blob/797526ede37d260c73a430cc7998b22761e36c94/tutorials/components/row/row.xml"
 <!-- Just place the children next to each other.
      The container's size will be according to the content -->
 <component>
