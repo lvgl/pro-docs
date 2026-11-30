@@ -1,4 +1,4 @@
-```xml title="examples/lvgl_open/screens/layouts/flex/lv_example_flex_flow.xml" source="https://github.com/lvgl/lvgl_pro/blob/797526ede37d260c73a430cc7998b22761e36c94/examples/lvgl_open/screens/layouts/flex/lv_example_flex_flow.xml"
+```xml title="examples/lvgl_open/screens/layouts/flex/lv_example_flex_flow.xml" source="https://github.com/lvgl/lvgl_pro/blob/626e1bb091dcc4136e51022f0a44128f0561e170/examples/lvgl_open/screens/layouts/flex/lv_example_flex_flow.xml"
 <!--
  @title Flex flow
  @brief Arrange children with a flex flow direction.

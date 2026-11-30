@@ -1,4 +1,4 @@
-```xml title="examples/lvgl_pro/screens/lv_example_spinner.xml" source="https://github.com/lvgl/lvgl_pro/blob/797526ede37d260c73a430cc7998b22761e36c94/examples/lvgl_pro/screens/lv_example_spinner.xml"
+```xml title="examples/lvgl_pro/screens/lv_example_spinner.xml" source="https://github.com/lvgl/lvgl_pro/blob/626e1bb091dcc4136e51022f0a44128f0561e170/examples/lvgl_pro/screens/lv_example_spinner.xml"
 <!--
  @title Spinner
  @brief Two spinners with different speeds, sweeps and arc styling.

@@ -1,4 +1,4 @@
-```xml title="examples/lvgl_open/screens/scroll/lv_example_scroll_scrollbar_mode.xml" source="https://github.com/lvgl/lvgl_pro/blob/797526ede37d260c73a430cc7998b22761e36c94/examples/lvgl_open/screens/scroll/lv_example_scroll_scrollbar_mode.xml"
+```xml title="examples/lvgl_open/screens/scroll/lv_example_scroll_scrollbar_mode.xml" source="https://github.com/lvgl/lvgl_pro/blob/626e1bb091dcc4136e51022f0a44128f0561e170/examples/lvgl_open/screens/scroll/lv_example_scroll_scrollbar_mode.xml"
 <!--
  @title Scrollbar mode
  @brief Compare an always-hidden scrollbar with an always-visible one.

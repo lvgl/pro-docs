@@ -1,0 +1,68 @@
+```xml title="tutorials/components/pages/page_language/page_language.xml" source="https://github.com/lvgl/lvgl_pro/blob/626e1bb091dcc4136e51022f0a44128f0561e170/tutorials/components/pages/page_language/page_language.xml"
+<component>
+	<api>
+		<prop name="index" type="int" default="-1" help="Set by content_area" />
+	</api>
+
+	<view
+		extends="page"
+		index="{index}"
+		title="Language"
+		subtitle="Labels with a translation_tag follow the language picked in C with lv_translation_set_language()."
+	>
+		<!-- One button per language -->
+		<card title="Language">
+			<lv_obj
+				width="100%"
+				height="content"
+				flex_flow="row"
+				style_bg_opa="0"
+				style_border_width="0"
+				style_pad_all="0"
+				style_pad_column="{space_sm}"
+				overflow_visible="true"
+				ext_draw_size="8"
+			>
+				<language_button
+					name="lang_en"
+					index="0"
+					code="en"
+					text="English"
+				/>
+				<language_button
+					name="lang_de"
+					index="1"
+					code="de"
+					text="Deutsch"
+				/>
+				<language_button
+					name="lang_zh"
+					index="2"
+					code="zh"
+					text="中文"
+				/>
+				<language_button
+					name="lang_ar"
+					index="3"
+					code="ar"
+					text="العربية"
+				/>
+			</lv_obj>
+		</card>
+
+		<!-- Labels that follow the selected language. base_dir="auto" makes Arabic right-to-left -->
+		<card title="Translated labels" style_base_dir="auto">
+			<lv_label translation_tag="greeting" width="100%">
+				<style name="style_title" />
+			</lv_label>
+			<lv_label translation_tag="sentence" width="100%" long_mode="wrap">
+				<style name="style_body" />
+			</lv_label>
+			<lv_label translation_tag="weather" width="100%">
+				<style name="style_body" />
+			</lv_label>
+			
+		</card>
+	</view>
+</component>
+```

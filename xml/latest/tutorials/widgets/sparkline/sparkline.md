@@ -1,0 +1,25 @@
+```xml title="tutorials/widgets/sparkline/sparkline.xml" source="https://github.com/lvgl/lvgl_pro/blob/626e1bb091dcc4136e51022f0a44128f0561e170/tutorials/widgets/sparkline/sparkline.xml"
+<widget>
+    <!-- sparkline.c implements these setters, sparkline_xml_parser.c maps the attributes to them -->
+    <api>
+        <prop name="bind_value" type="subject" help="Int subject sampled into the line"/>
+        <prop name="min_value" type="int" default="0" help="Value at the bottom"/>
+        <prop name="max_value" type="int" default="100" help="Value at the top"/>
+        <prop name="period" type="int" default="100" help="Sampling period in ms"/>
+    </api>
+
+    <styles>
+        <style name="style_sparkline" bg_opa="0" border_width="0" pad_all="0" line_width="3"
+               line_color="{color_accent}" line_rounded="true"/>
+    </styles>
+
+    <!-- Only the box and its line style. sparkline.c draws the line -->
+    <view extends="lv_obj" width="100%" height="100">
+        <style name="style_sparkline"/>
+    </view>
+
+    <previews>
+        <preview name="default" width="300" height="140" style_pad_all="16"/>
+    </previews>
+</widget>
+```

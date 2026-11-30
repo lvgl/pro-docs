@@ -1,0 +1,52 @@
+```xml title="tutorials/components/pages/page_animations/page_animations.xml" source="https://github.com/lvgl/lvgl_pro/blob/626e1bb091dcc4136e51022f0a44128f0561e170/tutorials/components/pages/page_animations/page_animations.xml"
+<component>
+	<api>
+		<prop name="index" type="int" default="-1" help="Set by content_area" />
+	</api>
+
+	<view
+		extends="page"
+		index="{index}"
+		title="Animations"
+		subtitle="A timeline animates several widgets. Events play it forward or backward."
+	>
+		<!-- Play the wave every time the page opens -->
+		<play_timeline_event trigger="{subject_page == index}" target="bars" timeline="timeline_wave" />
+
+		<card title="Timeline">
+			<!-- The bars and their timeline are a component, so this page keeps the slide-in of page.xml -->
+			<wave_bars name="bars" />
+		</card>
+
+		<lv_obj
+			width="100%"
+			height="content"
+			flex_flow="row"
+			style_bg_opa="0"
+			style_border_width="0"
+			style_pad_all="0"
+			style_pad_column="{space_sm}"
+			overflow_visible="true"
+			ext_draw_size="8"
+		>
+			<!-- Play the timeline forward or backward -->
+			<lv_button name="btn_play" flex_grow="1">
+				<style name="style_button" />
+				<style name="style_button_pressed" selector="pressed" />
+				<play_timeline_event target="bars" timeline="timeline_wave" />
+				<lv_label text="Play" align="center" />
+			</lv_button>
+			<lv_button name="btn_reverse" flex_grow="1">
+				<style name="style_button" />
+				<style name="style_button_pressed" selector="pressed" />
+				<play_timeline_event
+					target="bars"
+					timeline="timeline_wave"
+					reverse="true"
+				/>
+				<lv_label text="Reverse" align="center" />
+			</lv_button>
+		</lv_obj>
+	</view>
+</component>
+```

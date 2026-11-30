@@ -1,4 +1,4 @@
-```xml title="templates/basic/components/list/list_item/list_item.xml" source="https://github.com/lvgl/lvgl_pro/blob/797526ede37d260c73a430cc7998b22761e36c94/templates/basic/components/list/list_item/list_item.xml"
+```xml title="templates/basic/components/list/list_item/list_item.xml" source="https://github.com/lvgl/lvgl_pro/blob/626e1bb091dcc4136e51022f0a44128f0561e170/templates/basic/components/list/list_item/list_item.xml"
 <component>
 	<previews>
 		<preview name="default" width="320" />
