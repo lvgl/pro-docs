@@ -1,4 +1,4 @@
-```xml title="examples/lvgl_open/screens/widgets/chart/lv_example_chart_series.xml" source="https://github.com/lvgl/lvgl_pro/blob/626e1bb091dcc4136e51022f0a44128f0561e170/examples/lvgl_open/screens/widgets/chart/lv_example_chart_series.xml"
+```xml title="examples/lvgl_open/screens/widgets/chart/lv_example_chart_series.xml" source="https://github.com/lvgl/lvgl_pro/blob/5c799a5542123c3a3d1a259bd170fbf1839c66bc/examples/lvgl_open/screens/widgets/chart/lv_example_chart_series.xml"
 <!--
  @title Chart data series
  @brief Two series on the same chart, each bound to its own Y axis.

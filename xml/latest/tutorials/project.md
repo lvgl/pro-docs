@@ -1,4 +1,4 @@
-```xml title="tutorials/project.xml" source="https://github.com/lvgl/lvgl_pro/blob/626e1bb091dcc4136e51022f0a44128f0561e170/tutorials/project.xml"
+```xml title="tutorials/project.xml" source="https://github.com/lvgl/lvgl_pro/blob/5c799a5542123c3a3d1a259bd170fbf1839c66bc/tutorials/project.xml"
 <project name="tutorial" theme="default" lvgl_version="9.6.0">
 	<targets>
 		<!-- The first target is used by the CLI, the tests and the simulator window -->
