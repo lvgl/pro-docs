@@ -1,4 +1,4 @@
-```xml title="examples/lvgl_pro/screens/lv_example_arc.xml" source="https://github.com/lvgl/lvgl_pro/blob/5c799a5542123c3a3d1a259bd170fbf1839c66bc/examples/lvgl_pro/screens/lv_example_arc.xml"
+```xml title="examples/lvgl_pro/screens/lv_example_arc.xml" source="https://github.com/lvgl/lvgl_pro/blob/8f65f4def88706cbf32f758cb4aead1c0843645e/examples/lvgl_pro/screens/lv_example_arc.xml"
 <!--
  @title Arc
  @brief A bound arc with named styles on its main, indicator and knob parts.

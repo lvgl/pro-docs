@@ -1,4 +1,4 @@
-```xml title="templates/basic/components/controls/bar/bar.xml" source="https://github.com/lvgl/lvgl_pro/blob/5c799a5542123c3a3d1a259bd170fbf1839c66bc/templates/basic/components/controls/bar/bar.xml"
+```xml title="templates/basic/components/controls/bar/bar.xml" source="https://github.com/lvgl/lvgl_pro/blob/8f65f4def88706cbf32f758cb4aead1c0843645e/templates/basic/components/controls/bar/bar.xml"
 <component>
 	<previews>
 		<preview name="default" width="240" style_pad_all="20" />

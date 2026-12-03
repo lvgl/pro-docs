@@ -1,4 +1,4 @@
-```xml title="examples/lvgl_pro/screens/lv_example_calendar.xml" source="https://github.com/lvgl/lvgl_pro/blob/5c799a5542123c3a3d1a259bd170fbf1839c66bc/examples/lvgl_pro/screens/lv_example_calendar.xml"
+```xml title="examples/lvgl_pro/screens/lv_example_calendar.xml" source="https://github.com/lvgl/lvgl_pro/blob/8f65f4def88706cbf32f758cb4aead1c0843645e/examples/lvgl_pro/screens/lv_example_calendar.xml"
 <!--
  @title Calendar
  @brief A month view with today highlighted and a dropdown month picker.

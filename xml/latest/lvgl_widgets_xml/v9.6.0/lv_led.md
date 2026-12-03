@@ -1,4 +1,4 @@
-```xml title="lvgl_widgets_xml/v9.6.0/lv_led.xml" source="https://github.com/lvgl/lvgl_pro/blob/5c799a5542123c3a3d1a259bd170fbf1839c66bc/lvgl_widgets_xml/v9.6.0/lv_led.xml"
+```xml title="lvgl_widgets_xml/v9.6.0/lv_led.xml" source="https://github.com/lvgl/lvgl_pro/blob/8f65f4def88706cbf32f758cb4aead1c0843645e/lvgl_widgets_xml/v9.6.0/lv_led.xml"
 <!--
 Example
 <lv_led color="0xff0000" brightness="70%" />
