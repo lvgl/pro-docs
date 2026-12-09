@@ -1,4 +1,4 @@
-```xml title="tutorials/components/language_button/language_button.xml" source="https://github.com/lvgl/lvgl_pro/blob/4da352204c33f5fd934b4248fecf4613842b143d/tutorials/components/language_button/language_button.xml"
+```xml title="tutorials/components/language_button/language_button.xml" source="https://github.com/lvgl/lvgl_pro/blob/73470a5e161a0fb357f8fb3e60572df57ddb7ed3/tutorials/components/language_button/language_button.xml"
 <component>
     <api>
         <prop name="index" type="int" help="Value of subject_language for this language"/>

@@ -1,4 +1,4 @@
-```xml title="tutorials/components/nav_item/nav_item.xml" source="https://github.com/lvgl/lvgl_pro/blob/4da352204c33f5fd934b4248fecf4613842b143d/tutorials/components/nav_item/nav_item.xml"
+```xml title="tutorials/components/nav_item/nav_item.xml" source="https://github.com/lvgl/lvgl_pro/blob/73470a5e161a0fb357f8fb3e60572df57ddb7ed3/tutorials/components/nav_item/nav_item.xml"
 <component>
     <api>
         <prop name="index" type="int" help="The page this item opens"/>

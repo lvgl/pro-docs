@@ -1,4 +1,4 @@
-```xml title="examples/lvgl_pro/screens/lv_example_keyboard.xml" source="https://github.com/lvgl/lvgl_pro/blob/4da352204c33f5fd934b4248fecf4613842b143d/examples/lvgl_pro/screens/lv_example_keyboard.xml"
+```xml title="examples/lvgl_pro/screens/lv_example_keyboard.xml" source="https://github.com/lvgl/lvgl_pro/blob/73470a5e161a0fb357f8fb3e60572df57ddb7ed3/examples/lvgl_pro/screens/lv_example_keyboard.xml"
 <!--
  @title Keyboard
  @brief A keyboard paired with a text area, with key popovers enabled.
