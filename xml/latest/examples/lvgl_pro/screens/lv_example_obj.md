@@ -1,4 +1,4 @@
-```xml title="examples/lvgl_pro/screens/lv_example_obj.xml" source="https://github.com/lvgl/lvgl_pro/blob/8f65f4def88706cbf32f758cb4aead1c0843645e/examples/lvgl_pro/screens/lv_example_obj.xml"
+```xml title="examples/lvgl_pro/screens/lv_example_obj.xml" source="https://github.com/lvgl/lvgl_pro/blob/4da352204c33f5fd934b4248fecf4613842b143d/examples/lvgl_pro/screens/lv_example_obj.xml"
 <!--
  @title Base widget
  @brief A plain lv_obj used as a styled, scrollable, flex container.

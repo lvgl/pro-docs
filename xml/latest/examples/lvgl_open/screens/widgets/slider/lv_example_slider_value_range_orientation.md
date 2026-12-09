@@ -1,4 +1,4 @@
-```xml title="examples/lvgl_open/screens/widgets/slider/lv_example_slider_value_range_orientation.xml" source="https://github.com/lvgl/lvgl_pro/blob/8f65f4def88706cbf32f758cb4aead1c0843645e/examples/lvgl_open/screens/widgets/slider/lv_example_slider_value_range_orientation.xml"
+```xml title="examples/lvgl_open/screens/widgets/slider/lv_example_slider_value_range_orientation.xml" source="https://github.com/lvgl/lvgl_pro/blob/4da352204c33f5fd934b4248fecf4613842b143d/examples/lvgl_open/screens/widgets/slider/lv_example_slider_value_range_orientation.xml"
 <!--
  @title Slider value, range, and orientation
  @brief Set a custom numeric range and choose horizontal or vertical layout.

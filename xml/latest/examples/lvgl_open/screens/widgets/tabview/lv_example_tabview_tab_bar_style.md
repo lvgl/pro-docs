@@ -1,4 +1,4 @@
-```xml title="examples/lvgl_open/screens/widgets/tabview/lv_example_tabview_tab_bar_style.xml" source="https://github.com/lvgl/lvgl_pro/blob/8f65f4def88706cbf32f758cb4aead1c0843645e/examples/lvgl_open/screens/widgets/tabview/lv_example_tabview_tab_bar_style.xml"
+```xml title="examples/lvgl_open/screens/widgets/tabview/lv_example_tabview_tab_bar_style.xml" source="https://github.com/lvgl/lvgl_pro/blob/4da352204c33f5fd934b4248fecf4613842b143d/examples/lvgl_open/screens/widgets/tabview/lv_example_tabview_tab_bar_style.xml"
 <!--
  @title Tab view styling spots
  @brief Three independent style targets: tab view body, tab bar, and a single tab.

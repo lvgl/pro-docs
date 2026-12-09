@@ -1,4 +1,4 @@
-```xml title="lvgl_widgets_xml/v9.4.0/lv_dropdown.xml" source="https://github.com/lvgl/lvgl_pro/blob/8f65f4def88706cbf32f758cb4aead1c0843645e/lvgl_widgets_xml/v9.4.0/lv_dropdown.xml"
+```xml title="lvgl_widgets_xml/v9.4.0/lv_dropdown.xml" source="https://github.com/lvgl/lvgl_pro/blob/4da352204c33f5fd934b4248fecf4613842b143d/lvgl_widgets_xml/v9.4.0/lv_dropdown.xml"
 <!--
 Example
 <lv_dropdown options="option1\noption2" dir="left">

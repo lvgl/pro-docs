@@ -1,4 +1,4 @@
-```xml title="tutorials/widgets/sparkline/sparkline.xml" source="https://github.com/lvgl/lvgl_pro/blob/8f65f4def88706cbf32f758cb4aead1c0843645e/tutorials/widgets/sparkline/sparkline.xml"
+```xml title="tutorials/widgets/sparkline/sparkline.xml" source="https://github.com/lvgl/lvgl_pro/blob/4da352204c33f5fd934b4248fecf4613842b143d/tutorials/widgets/sparkline/sparkline.xml"
 <widget>
     <!-- sparkline.c implements these setters, sparkline_xml_parser.c maps the attributes to them -->
     <api>

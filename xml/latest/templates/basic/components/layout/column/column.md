@@ -1,4 +1,4 @@
-```xml title="templates/basic/components/layout/column/column.xml" source="https://github.com/lvgl/lvgl_pro/blob/8f65f4def88706cbf32f758cb4aead1c0843645e/templates/basic/components/layout/column/column.xml"
+```xml title="templates/basic/components/layout/column/column.xml" source="https://github.com/lvgl/lvgl_pro/blob/4da352204c33f5fd934b4248fecf4613842b143d/templates/basic/components/layout/column/column.xml"
 <component>
 	<api>
 		<prop name="pad" type="int" default="0" help="Inner padding on all sides" />
