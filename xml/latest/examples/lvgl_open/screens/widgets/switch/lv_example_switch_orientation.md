@@ -1,4 +1,4 @@
-```xml title="examples/lvgl_open/screens/widgets/switch/lv_example_switch_orientation.xml" source="https://github.com/lvgl/lvgl_pro/blob/1ea1ef7b7ed16d01319e5b6f51c7fd4a9ab44058/examples/lvgl_open/screens/widgets/switch/lv_example_switch_orientation.xml"
+```xml title="examples/lvgl_open/screens/widgets/switch/lv_example_switch_orientation.xml" source="https://github.com/lvgl/lvgl_pro/blob/c9a8bd15a78e4a0b5e470fd0850ed0e01267b845/examples/lvgl_open/screens/widgets/switch/lv_example_switch_orientation.xml"
 <!--
  @title Switch orientation
  @brief Lay the switch out horizontally or vertically.

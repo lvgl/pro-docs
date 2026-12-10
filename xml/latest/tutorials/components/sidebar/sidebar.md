@@ -1,4 +1,4 @@
-```xml title="tutorials/components/sidebar/sidebar.xml" source="https://github.com/lvgl/lvgl_pro/blob/1ea1ef7b7ed16d01319e5b6f51c7fd4a9ab44058/tutorials/components/sidebar/sidebar.xml"
+```xml title="tutorials/components/sidebar/sidebar.xml" source="https://github.com/lvgl/lvgl_pro/blob/c9a8bd15a78e4a0b5e470fd0850ed0e01267b845/tutorials/components/sidebar/sidebar.xml"
 <component>
 	<view
 		extends="lv_obj"

@@ -1,4 +1,4 @@
-```xml title="lvgl_widgets_xml/v9.6.0/lv_spinner.xml" source="https://github.com/lvgl/lvgl_pro/blob/1ea1ef7b7ed16d01319e5b6f51c7fd4a9ab44058/lvgl_widgets_xml/v9.6.0/lv_spinner.xml"
+```xml title="lvgl_widgets_xml/v9.6.0/lv_spinner.xml" source="https://github.com/lvgl/lvgl_pro/blob/c9a8bd15a78e4a0b5e470fd0850ed0e01267b845/lvgl_widgets_xml/v9.6.0/lv_spinner.xml"
 <!--
 Example
 <lv_spinner anim_duration="1500" arc_sweep="90"/>
