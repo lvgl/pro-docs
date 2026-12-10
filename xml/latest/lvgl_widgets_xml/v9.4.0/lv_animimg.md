@@ -1,4 +1,4 @@
-```xml title="lvgl_widgets_xml/v9.4.0/lv_animimg.xml" source="https://github.com/lvgl/lvgl_pro/blob/73470a5e161a0fb357f8fb3e60572df57ddb7ed3/lvgl_widgets_xml/v9.4.0/lv_animimg.xml"
+```xml title="lvgl_widgets_xml/v9.4.0/lv_animimg.xml" source="https://github.com/lvgl/lvgl_pro/blob/1ea1ef7b7ed16d01319e5b6f51c7fd4a9ab44058/lvgl_widgets_xml/v9.4.0/lv_animimg.xml"
 <!--
 Example
 <lv_animimg src="img1 img2" duration="300" repeat_count="3"/>

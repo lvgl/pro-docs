@@ -1,4 +1,4 @@
-```xml title="examples/lvgl_open/screens/widgets/span/lv_example_span_styling.xml" source="https://github.com/lvgl/lvgl_pro/blob/73470a5e161a0fb357f8fb3e60572df57ddb7ed3/examples/lvgl_open/screens/widgets/span/lv_example_span_styling.xml"
+```xml title="examples/lvgl_open/screens/widgets/span/lv_example_span_styling.xml" source="https://github.com/lvgl/lvgl_pro/blob/1ea1ef7b7ed16d01319e5b6f51c7fd4a9ab44058/examples/lvgl_open/screens/widgets/span/lv_example_span_styling.xml"
 <!--
  @title Spangroup styled text
  @brief Mix per-span color and decoration in one wrapping rich-text block.
