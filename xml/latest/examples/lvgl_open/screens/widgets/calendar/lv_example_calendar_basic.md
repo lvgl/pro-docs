@@ -1,4 +1,4 @@
-```xml title="examples/lvgl_open/screens/widgets/calendar/lv_example_calendar_basic.xml" source="https://github.com/lvgl/lvgl_pro/blob/7d8d74fd3ecae7cda60ffe1184bfbf45e4ce9de4/examples/lvgl_open/screens/widgets/calendar/lv_example_calendar_basic.xml"
+```xml title="examples/lvgl_open/screens/widgets/calendar/lv_example_calendar_basic.xml" source="https://github.com/lvgl/lvgl_pro/blob/8950b6b09b3b4b9f562364260c3b14318ac6a029/examples/lvgl_open/screens/widgets/calendar/lv_example_calendar_basic.xml"
 <!--
  @title Calendar basics
  @brief Month view with an arrow header for navigation.

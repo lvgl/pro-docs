@@ -1,4 +1,4 @@
-```xml title="lvgl_widgets_xml/v9.4.0/globals.xml" source="https://github.com/lvgl/lvgl_pro/blob/7d8d74fd3ecae7cda60ffe1184bfbf45e4ce9de4/lvgl_widgets_xml/v9.4.0/globals.xml"
+```xml title="lvgl_widgets_xml/v9.4.0/globals.xml" source="https://github.com/lvgl/lvgl_pro/blob/8950b6b09b3b4b9f562364260c3b14318ac6a029/lvgl_widgets_xml/v9.4.0/globals.xml"
 <api>
     <enumdef name="lv_state" help="Widget states">
         <enum name="default" help="Normal state"/>
