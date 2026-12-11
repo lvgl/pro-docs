@@ -1,4 +1,4 @@
-```xml title="lvgl_widgets_xml/v9.6.0/lv_arc.xml" source="https://github.com/lvgl/lvgl_pro/blob/c9a8bd15a78e4a0b5e470fd0850ed0e01267b845/lvgl_widgets_xml/v9.6.0/lv_arc.xml"
+```xml title="lvgl_widgets_xml/v9.6.0/lv_arc.xml" source="https://github.com/lvgl/lvgl_pro/blob/7d8d74fd3ecae7cda60ffe1184bfbf45e4ce9de4/lvgl_widgets_xml/v9.6.0/lv_arc.xml"
 <!--
 Example
 <lv_arc mode="reverse" bg_start_angle="30" bg_end_ange="150"

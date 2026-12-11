@@ -1,4 +1,4 @@
-```xml title="lvgl_widgets_xml/v9.5.0/lv_imagebutton.xml" source="https://github.com/lvgl/lvgl_pro/blob/c9a8bd15a78e4a0b5e470fd0850ed0e01267b845/lvgl_widgets_xml/v9.5.0/lv_imagebutton.xml"
+```xml title="lvgl_widgets_xml/v9.5.0/lv_imagebutton.xml" source="https://github.com/lvgl/lvgl_pro/blob/7d8d74fd3ecae7cda60ffe1184bfbf45e4ce9de4/lvgl_widgets_xml/v9.5.0/lv_imagebutton.xml"
 <!--
 <lv_imagebutton state="checked">
     <lv_imagebutton-src state="released" left="normal_left" mid="normal_mid" right="normal_right"/>

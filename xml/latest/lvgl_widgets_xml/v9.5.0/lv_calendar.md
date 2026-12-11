@@ -1,4 +1,4 @@
-```xml title="lvgl_widgets_xml/v9.5.0/lv_calendar.xml" source="https://github.com/lvgl/lvgl_pro/blob/c9a8bd15a78e4a0b5e470fd0850ed0e01267b845/lvgl_widgets_xml/v9.5.0/lv_calendar.xml"
+```xml title="lvgl_widgets_xml/v9.5.0/lv_calendar.xml" source="https://github.com/lvgl/lvgl_pro/blob/7d8d74fd3ecae7cda60ffe1184bfbf45e4ce9de4/lvgl_widgets_xml/v9.5.0/lv_calendar.xml"
 <!--
 Example
 <lv_calendar src="img1 img2" duration="300" repeat_count="3"/>

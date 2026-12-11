@@ -1,4 +1,4 @@
-```xml title="templates/basic/components/controls/arc/arc.xml" source="https://github.com/lvgl/lvgl_pro/blob/c9a8bd15a78e4a0b5e470fd0850ed0e01267b845/templates/basic/components/controls/arc/arc.xml"
+```xml title="templates/basic/components/controls/arc/arc.xml" source="https://github.com/lvgl/lvgl_pro/blob/7d8d74fd3ecae7cda60ffe1184bfbf45e4ce9de4/templates/basic/components/controls/arc/arc.xml"
 <component>
 	<previews>
 		<preview name="default" width="220" height="220" style_pad_all="20" />
