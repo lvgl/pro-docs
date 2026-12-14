@@ -1,4 +1,4 @@
-```xml title="examples/lvgl_open/screens/widgets/spinbox/lv_example_spinbox_format.xml" source="https://github.com/lvgl/lvgl_pro/blob/8950b6b09b3b4b9f562364260c3b14318ac6a029/examples/lvgl_open/screens/widgets/spinbox/lv_example_spinbox_format.xml"
+```xml title="examples/lvgl_open/screens/widgets/spinbox/lv_example_spinbox_format.xml" source="https://github.com/lvgl/lvgl_pro/blob/e0a7c1465f3858f24dd61de0b578748175b2ad60/examples/lvgl_open/screens/widgets/spinbox/lv_example_spinbox_format.xml"
 <!--
  @title Spinbox digit count and decimal point
  @brief Control how the number is displayed: how many digits, and where the dot goes.

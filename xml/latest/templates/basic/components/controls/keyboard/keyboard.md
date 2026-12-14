@@ -1,4 +1,4 @@
-```xml title="templates/basic/components/controls/keyboard/keyboard.xml" source="https://github.com/lvgl/lvgl_pro/blob/8950b6b09b3b4b9f562364260c3b14318ac6a029/templates/basic/components/controls/keyboard/keyboard.xml"
+```xml title="templates/basic/components/controls/keyboard/keyboard.xml" source="https://github.com/lvgl/lvgl_pro/blob/e0a7c1465f3858f24dd61de0b578748175b2ad60/templates/basic/components/controls/keyboard/keyboard.xml"
 <component>
 	<previews>
 		<preview name="light" width="360" height="200" />
