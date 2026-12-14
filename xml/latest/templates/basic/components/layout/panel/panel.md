@@ -1,4 +1,4 @@
-```xml title="templates/basic/components/layout/panel/panel.xml" source="https://github.com/lvgl/lvgl_pro/blob/e0a7c1465f3858f24dd61de0b578748175b2ad60/templates/basic/components/layout/panel/panel.xml"
+```xml title="templates/basic/components/layout/panel/panel.xml" source="https://github.com/lvgl/lvgl_pro/blob/5e7e0ba79e4ecc8c0d0e00e26a3d483e4f9e8ffc/templates/basic/components/layout/panel/panel.xml"
 <component>
 	<previews>
 		<preview name="light" width="240" height="140" />
