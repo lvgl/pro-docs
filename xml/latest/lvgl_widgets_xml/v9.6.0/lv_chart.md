@@ -1,4 +1,4 @@
-```xml title="lvgl_widgets_xml/v9.6.0/lv_chart.xml" source="https://github.com/lvgl/lvgl_pro/blob/0f4c07f74b4d921a9122eb38fe9e2e54fe4f888b/lvgl_widgets_xml/v9.6.0/lv_chart.xml"
+```xml title="lvgl_widgets_xml/v9.6.0/lv_chart.xml" source="https://github.com/lvgl/lvgl_pro/blob/a2552340233ea973d29e597b66a67d157ebb7b5d/lvgl_widgets_xml/v9.6.0/lv_chart.xml"
 <!--
 <lv_chart type="bar" point_count="30">
     <lv_chart-series color="0xff0000" axis="primary_y" values="10, 20, 10, 33"/>

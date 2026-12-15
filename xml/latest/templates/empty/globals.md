@@ -1,4 +1,4 @@
-```xml title="templates/empty/globals.xml" source="https://github.com/lvgl/lvgl_pro/blob/0f4c07f74b4d921a9122eb38fe9e2e54fe4f888b/templates/empty/globals.xml"
+```xml title="templates/empty/globals.xml" source="https://github.com/lvgl/lvgl_pro/blob/a2552340233ea973d29e597b66a67d157ebb7b5d/templates/empty/globals.xml"
 <globals>
     <api>
         <!-- Add <enumdefs> here -->
