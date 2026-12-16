@@ -1,4 +1,4 @@
-```xml title="examples/lvgl_open/screens/widgets/obj/lv_example_obj_bind_style.xml" source="https://github.com/lvgl/lvgl_pro/blob/a2552340233ea973d29e597b66a67d157ebb7b5d/examples/lvgl_open/screens/widgets/obj/lv_example_obj_bind_style.xml"
+```xml title="examples/lvgl_open/screens/widgets/obj/lv_example_obj_bind_style.xml" source="https://github.com/lvgl/lvgl_pro/blob/096a73c3d1e9c105a429c6857902ac6965a965ce/examples/lvgl_open/screens/widgets/obj/lv_example_obj_bind_style.xml"
 <!--
  @title Obj bind style (theme toggle)
  @brief Apply a named style only when a subject equals a reference value.

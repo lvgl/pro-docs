@@ -1,4 +1,4 @@
-```xml title="tutorials/components/page/page.xml" source="https://github.com/lvgl/lvgl_pro/blob/a2552340233ea973d29e597b66a67d157ebb7b5d/tutorials/components/page/page.xml"
+```xml title="tutorials/components/page/page.xml" source="https://github.com/lvgl/lvgl_pro/blob/096a73c3d1e9c105a429c6857902ac6965a965ce/tutorials/components/page/page.xml"
 <component>
 	<!-- Every page passes its index, title and subtitle -->
 	<api>

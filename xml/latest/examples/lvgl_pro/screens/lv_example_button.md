@@ -1,4 +1,4 @@
-```xml title="examples/lvgl_pro/screens/lv_example_button.xml" source="https://github.com/lvgl/lvgl_pro/blob/a2552340233ea973d29e597b66a67d157ebb7b5d/examples/lvgl_pro/screens/lv_example_button.xml"
+```xml title="examples/lvgl_pro/screens/lv_example_button.xml" source="https://github.com/lvgl/lvgl_pro/blob/096a73c3d1e9c105a429c6857902ac6965a965ce/examples/lvgl_pro/screens/lv_example_button.xml"
 <!--
  @title Button
  @brief A normal, a toggleable and a disabled button with per-state styling.

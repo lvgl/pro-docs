@@ -1,4 +1,4 @@
-```xml title="tutorials/components/pages/page_binding/page_binding.xml" source="https://github.com/lvgl/lvgl_pro/blob/a2552340233ea973d29e597b66a67d157ebb7b5d/tutorials/components/pages/page_binding/page_binding.xml"
+```xml title="tutorials/components/pages/page_binding/page_binding.xml" source="https://github.com/lvgl/lvgl_pro/blob/096a73c3d1e9c105a429c6857902ac6965a965ce/tutorials/components/pages/page_binding/page_binding.xml"
 <component>
     <api>
         <prop name="index" type="int" default="-1" help="Set by content_area"/>
