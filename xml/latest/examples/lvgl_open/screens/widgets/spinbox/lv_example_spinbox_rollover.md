@@ -1,4 +1,4 @@
-```xml title="examples/lvgl_open/screens/widgets/spinbox/lv_example_spinbox_rollover.xml" source="https://github.com/lvgl/lvgl_pro/blob/096a73c3d1e9c105a429c6857902ac6965a965ce/examples/lvgl_open/screens/widgets/spinbox/lv_example_spinbox_rollover.xml"
+```xml title="examples/lvgl_open/screens/widgets/spinbox/lv_example_spinbox_rollover.xml" source="https://github.com/lvgl/lvgl_pro/blob/d3263eca5c0a62f0bdd1dede9cbd4e559146c985/examples/lvgl_open/screens/widgets/spinbox/lv_example_spinbox_rollover.xml"
 <!--
  @title Spinbox rollover
  @brief Wrap the value around when it hits a bound instead of sticking.

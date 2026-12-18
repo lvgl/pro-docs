@@ -1,4 +1,4 @@
-```xml title="examples/lvgl_open/screens/layouts/grid/lv_example_grid_ignore_layout.xml" source="https://github.com/lvgl/lvgl_pro/blob/096a73c3d1e9c105a429c6857902ac6965a965ce/examples/lvgl_open/screens/layouts/grid/lv_example_grid_ignore_layout.xml"
+```xml title="examples/lvgl_open/screens/layouts/grid/lv_example_grid_ignore_layout.xml" source="https://github.com/lvgl/lvgl_pro/blob/d3263eca5c0a62f0bdd1dede9cbd4e559146c985/examples/lvgl_open/screens/layouts/grid/lv_example_grid_ignore_layout.xml"
 <!--
  @title Grid ignore layout
  @brief Detach an item from grid placement.

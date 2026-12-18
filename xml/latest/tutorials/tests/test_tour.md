@@ -1,4 +1,4 @@
-```xml title="tutorials/tests/test_tour.xml" source="https://github.com/lvgl/lvgl_pro/blob/096a73c3d1e9c105a429c6857902ac6965a965ce/tutorials/tests/test_tour.xml"
+```xml title="tutorials/tests/test_tour.xml" source="https://github.com/lvgl/lvgl_pro/blob/d3263eca5c0a62f0bdd1dede9cbd4e559146c985/tutorials/tests/test_tour.xml"
 <test>
 	<view extends="screen_main" />
 
