@@ -1,4 +1,4 @@
-```xml title="templates/basic/project.xml" source="https://github.com/lvgl/lvgl_pro/blob/d3263eca5c0a62f0bdd1dede9cbd4e559146c985/templates/basic/project.xml"
+```xml title="templates/basic/project.xml" source="https://github.com/lvgl/lvgl_pro/blob/d44033069bce1921a3b9eeda41b576bf1364b568/templates/basic/project.xml"
 <project lvgl_version="9.6.0" theme="simple">
 	<targets>
 		<target name="target1">

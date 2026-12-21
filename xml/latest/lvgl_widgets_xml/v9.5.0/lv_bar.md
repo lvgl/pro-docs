@@ -1,4 +1,4 @@
-```xml title="lvgl_widgets_xml/v9.5.0/lv_bar.xml" source="https://github.com/lvgl/lvgl_pro/blob/d3263eca5c0a62f0bdd1dede9cbd4e559146c985/lvgl_widgets_xml/v9.5.0/lv_bar.xml"
+```xml title="lvgl_widgets_xml/v9.5.0/lv_bar.xml" source="https://github.com/lvgl/lvgl_pro/blob/d44033069bce1921a3b9eeda41b576bf1364b568/lvgl_widgets_xml/v9.5.0/lv_bar.xml"
 <!--
 Example
 <lv_bar mode="symmetrical" range="-40 100" value="60"/>

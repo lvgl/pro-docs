@@ -1,4 +1,4 @@
-```xml title="examples/lvgl_pro/screens/lv_example_spangroup.xml" source="https://github.com/lvgl/lvgl_pro/blob/d3263eca5c0a62f0bdd1dede9cbd4e559146c985/examples/lvgl_pro/screens/lv_example_spangroup.xml"
+```xml title="examples/lvgl_pro/screens/lv_example_spangroup.xml" source="https://github.com/lvgl/lvgl_pro/blob/d44033069bce1921a3b9eeda41b576bf1364b568/examples/lvgl_pro/screens/lv_example_spangroup.xml"
 <!--
  @title Span group
  @brief Rich text built from spans with different fonts, colours and sizes.
