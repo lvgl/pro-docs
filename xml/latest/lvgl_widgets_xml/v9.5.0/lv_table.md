@@ -1,4 +1,4 @@
-```xml title="lvgl_widgets_xml/v9.5.0/lv_table.xml" source="https://github.com/lvgl/lvgl_pro/blob/d44033069bce1921a3b9eeda41b576bf1364b568/lvgl_widgets_xml/v9.5.0/lv_table.xml"
+```xml title="lvgl_widgets_xml/v9.5.0/lv_table.xml" source="https://github.com/lvgl/lvgl_pro/blob/f3c100c3c7a1a896f199231483ee5095a4b2b68c/lvgl_widgets_xml/v9.5.0/lv_table.xml"
 <!--
 <lv_table column_count="4">
     <lv_table-column column="2" width="30px"/>

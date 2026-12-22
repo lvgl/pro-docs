@@ -1,4 +1,4 @@
-```xml title="tutorials/components/wave_bars/wave_bars.xml" source="https://github.com/lvgl/lvgl_pro/blob/d44033069bce1921a3b9eeda41b576bf1364b568/tutorials/components/wave_bars/wave_bars.xml"
+```xml title="tutorials/components/wave_bars/wave_bars.xml" source="https://github.com/lvgl/lvgl_pro/blob/f3c100c3c7a1a896f199231483ee5095a4b2b68c/tutorials/components/wave_bars/wave_bars.xml"
 <component>
 	<!-- Height of the bars at the start and the end of the animation -->
 	<consts>

@@ -1,4 +1,4 @@
-```xml title="examples/lvgl_pro/screens/lv_example_switch.xml" source="https://github.com/lvgl/lvgl_pro/blob/d44033069bce1921a3b9eeda41b576bf1364b568/examples/lvgl_pro/screens/lv_example_switch.xml"
+```xml title="examples/lvgl_pro/screens/lv_example_switch.xml" source="https://github.com/lvgl/lvgl_pro/blob/f3c100c3c7a1a896f199231483ee5095a4b2b68c/examples/lvgl_pro/screens/lv_example_switch.xml"
 <!--
  @title Switch
  @brief A checked and a disabled switch, plus a two-way bound pair.

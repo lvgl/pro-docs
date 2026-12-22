@@ -1,4 +1,4 @@
-```xml title="lvgl_widgets_xml/v9.6.0/lv_obj.xml" source="https://github.com/lvgl/lvgl_pro/blob/d44033069bce1921a3b9eeda41b576bf1364b568/lvgl_widgets_xml/v9.6.0/lv_obj.xml"
+```xml title="lvgl_widgets_xml/v9.6.0/lv_obj.xml" source="https://github.com/lvgl/lvgl_pro/blob/f3c100c3c7a1a896f199231483ee5095a4b2b68c/lvgl_widgets_xml/v9.6.0/lv_obj.xml"
 <!--
 Example
 <lv_obj width="100" hidden="true"/>

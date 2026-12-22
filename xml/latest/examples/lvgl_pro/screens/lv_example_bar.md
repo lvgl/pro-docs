@@ -1,4 +1,4 @@
-```xml title="examples/lvgl_pro/screens/lv_example_bar.xml" source="https://github.com/lvgl/lvgl_pro/blob/d44033069bce1921a3b9eeda41b576bf1364b568/examples/lvgl_pro/screens/lv_example_bar.xml"
+```xml title="examples/lvgl_pro/screens/lv_example_bar.xml" source="https://github.com/lvgl/lvgl_pro/blob/f3c100c3c7a1a896f199231483ee5095a4b2b68c/examples/lvgl_pro/screens/lv_example_bar.xml"
 <!--
  @title Bar
  @brief Bound, range, reversed-with-gradient and vertical bars.
