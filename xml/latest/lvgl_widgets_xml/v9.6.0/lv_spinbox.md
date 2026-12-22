@@ -1,4 +1,4 @@
-```xml title="lvgl_widgets_xml/v9.6.0/lv_spinbox.xml" source="https://github.com/lvgl/lvgl_pro/blob/f3c100c3c7a1a896f199231483ee5095a4b2b68c/lvgl_widgets_xml/v9.6.0/lv_spinbox.xml"
+```xml title="lvgl_widgets_xml/v9.6.0/lv_spinbox.xml" source="https://github.com/lvgl/lvgl_pro/blob/20490e75dc0c5e4d946afd66e20cc5c64d1e02fa/lvgl_widgets_xml/v9.6.0/lv_spinbox.xml"
 <!--
 Example
 <lv_spinbox digit_count="5" dec_point_pos="3" value="12345"/>
