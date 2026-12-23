@@ -1,4 +1,4 @@
-```xml title="examples/lvgl_open/screens/widgets/button/lv_example_button_styling.xml" source="https://github.com/lvgl/lvgl_pro/blob/20490e75dc0c5e4d946afd66e20cc5c64d1e02fa/examples/lvgl_open/screens/widgets/button/lv_example_button_styling.xml"
+```xml title="examples/lvgl_open/screens/widgets/button/lv_example_button_styling.xml" source="https://github.com/lvgl/lvgl_pro/blob/7ff50c5a9e94b90cd43cfc9658db8546a235c45f/examples/lvgl_open/screens/widgets/button/lv_example_button_styling.xml"
 <!--
  @title Button styling
  @brief State-aware colors, rounded corners, shadow, and a pressed outline.

@@ -1,4 +1,4 @@
-```xml title="templates/basic/components/controls/switch/switch.xml" source="https://github.com/lvgl/lvgl_pro/blob/20490e75dc0c5e4d946afd66e20cc5c64d1e02fa/templates/basic/components/controls/switch/switch.xml"
+```xml title="templates/basic/components/controls/switch/switch.xml" source="https://github.com/lvgl/lvgl_pro/blob/7ff50c5a9e94b90cd43cfc9658db8546a235c45f/templates/basic/components/controls/switch/switch.xml"
 <component>
 	<previews>
 		<preview name="default" width="120" style_pad_all="10" />
