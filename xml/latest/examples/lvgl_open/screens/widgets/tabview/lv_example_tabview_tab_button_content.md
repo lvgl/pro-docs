@@ -1,4 +1,4 @@
-```xml title="examples/lvgl_open/screens/widgets/tabview/lv_example_tabview_tab_button_content.xml" source="https://github.com/lvgl/lvgl_pro/blob/7ff50c5a9e94b90cd43cfc9658db8546a235c45f/examples/lvgl_open/screens/widgets/tabview/lv_example_tabview_tab_button_content.xml"
+```xml title="examples/lvgl_open/screens/widgets/tabview/lv_example_tabview_tab_button_content.xml" source="https://github.com/lvgl/lvgl_pro/blob/35dd54300a6d1866a33c57c8ef0e81fe6dcee9af/examples/lvgl_open/screens/widgets/tabview/lv_example_tabview_tab_button_content.xml"
 <!--
  @title Tab view tab-button content
  @brief Attach a child widget to a specific tab button via `<lv_tabview-tab_button>`.

@@ -1,4 +1,4 @@
-```xml title="lvgl_widgets_xml/v9.5.0/lv_spangroup.xml" source="https://github.com/lvgl/lvgl_pro/blob/7ff50c5a9e94b90cd43cfc9658db8546a235c45f/lvgl_widgets_xml/v9.5.0/lv_spangroup.xml"
+```xml title="lvgl_widgets_xml/v9.5.0/lv_spangroup.xml" source="https://github.com/lvgl/lvgl_pro/blob/35dd54300a6d1866a33c57c8ef0e81fe6dcee9af/lvgl_widgets_xml/v9.5.0/lv_spangroup.xml"
 <!--
 Example
 <lv_spangroup width="300" height="content">
